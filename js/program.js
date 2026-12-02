@@ -3,7 +3,6 @@ fetch("./data/program.json")
   .then(({ program, people }) => {
     document.title = program.title;
     document.querySelector("#program-title").textContent = program.title;
-    // textContent вставляет именно текст, а не HTML — это безопасно.
     document.querySelector("#program-description").textContent = program.description;
     document.querySelector("#program-details").textContent = program.details;
     document.querySelector("#programUrl").href = program.programUrl;
