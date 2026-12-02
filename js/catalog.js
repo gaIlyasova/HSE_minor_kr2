@@ -10,6 +10,7 @@ fetch("./data/catalog.json")
           <p class="card-text">${book.description}.</p>
           <p class="card-text text-secondary">Язык оригинала: ${book.original}</p>
           <p class="card-text">Артикул: <strong>${book.vendor_code}</strong><br>Цена: ${book.price} р.</p>
+          <a class="btn btn-primary mt-auto" href="./order.html?book=${book.vendor_code}">Заказать</a>
         </li>
       `)
       .join("");
