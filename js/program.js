@@ -17,7 +17,6 @@ fetch("./data/program.json")
               <h6 class="card-title">${person.name}</h6>
               <p class="card-text">${person.note}</p>
               <a href="mailto:${person.email}">${person.email}</a>
-              <!-- У каждого участника может быть несколько ссылок (например, контрольная 1 и контрольная 2) -->
               ${person.links
                 .map(link => `<a href="${link.url}" target="_blank"><br>${link.title}</a>`)
                 .join("")}
